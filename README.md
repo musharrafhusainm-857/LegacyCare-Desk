@@ -60,6 +60,3 @@ Open the local URL printed in the terminal.
 
 This is a learning/demo project. It does not yet include login, role permissions, email notifications, file attachments, audit history or production deployment configuration. For a real company rollout, add authentication and authorization, audit logs, backups, HTTPS configuration, secret management and automated tests. A useful next step would be role-based access for employees, support staff and managers.
 
-## Portfolio note
-
-The sample records are fictional. Replace them with your own test data and add screenshots of the dashboard, request form and filtered request list to your GitHub README. Be ready to explain the database table, controller actions, validation and parameterized queries in an interview.
